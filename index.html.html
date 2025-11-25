@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height:800px;
+            border:2px solid chartreuse;
+            margin:20px auto;
+            width:1000px;
+        }
+        .box1{
+            background-image: url(image1.jpg),linear-gradient(to top,red,green,blue);
+            background-size: cover;
+            background-attachment: scroll;
+            background-blend-mode:multiply;
+
+        }
+        .box2{
+            background-image: url(image2.jpg);
+            background-size: contain;
+            background-attachment:fixed;
+            
+        }
+        .box3{
+            background-image: url(image3.jpg);
+            background-attachment: scroll;
+        }
+        .box4{
+            border-top-width:20px;
+            border-top-style:dashed;
+            border-top-color: red;
+            border-bottom-width:20px;
+            border-bottom-style: solid;
+            border-bottom-color:green;
+            border-right-width: inset;
+            border-right-color: pink;
+            border-left-width:20px;
+            border-left-color:pink;
+            border-left-style:outset
+
+
+
+        }
+        .box5{
+            background-image:url(image5.jpg);
+            background-repeat: repeat;
+        
+        }
+    
+        
+    </style>
+
+</head>
+<body>
+    <div class="box1">this is to show background images</div>
+    <div class="box2">this is to show background images</div>
+    <div class="box3">this is to show background images</div>
+    <div class="box4">this is to show background images</div>
+    <div class="box5">this is to show background images</div>
+    
+    
+</body>
+</html>
